@@ -1,22 +1,20 @@
-# AP Compass MVP
+# AP Shelf
 
-Static self-study planner for AP students.
-
-## Included
-
-- Course picker for AP Calculus BC and AP Precalculus BC.
-- Unit and topic roadmap scaffolds with blank study material descriptions.
-- Calendar generator based on start date, exam date, study days, and hours per week.
-- Editable study tasks with completion, notes, dates, and hours.
-- Topic completion, unit progress, overall progress, mastery sliders, and video watched tracking.
-- Blank YouTube embed and practice question areas for the next content pass.
+Next.js + TypeScript MVP for AP Calculus BC self-study, including AP Precalculus readiness, resources, practice, progress tracking, YouTube embeds, and a local study calendar.
 
 ## Run
 
-Open `index.html` directly in a browser, or serve the folder locally:
-
 ```powershell
-python -m http.server 4173 --bind 127.0.0.1
+npm install
+npm run dev
 ```
 
-Then open `http://127.0.0.1:4173/index.html`.
+Open `http://localhost:3000/courses/ap-calculus-bc`.
+
+## Routes
+
+- `/courses/ap-calculus-bc`
+- `/courses/ap-calculus-bc/precalc-readiness`
+- `/courses/ap-calculus-bc/resources`
+- `/courses/ap-calculus-bc/practice`
+- `/courses/ap-calculus-bc/calendar`
